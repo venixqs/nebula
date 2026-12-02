@@ -1,0 +1,2064 @@
+{
+ "version": 2,
+ "note": "NEBULA Spiele-Datenbank. Neue Spiele hier eintragen – NEBULA lädt die Datei automatisch von GitHub. Platzhalter in Tipps: {lat} = Reflex/Anti-Lag-Tipp, {up} = DLSS/FSR, {hz} = Monitor-Hz. Erlaubt ist nur <b>…</b> zur Hervorhebung. Felder zum Erkennen: steam (App-IDs), epic (AppName), riot (Produkt), bnet (Battle.net-Code), names (Namen in Launchern), exes (Prozessnamen), paths (feste Installationsorte, %LOCALAPPDATA% usw. erlaubt).",
+ "genres": {
+  "shooter": {
+   "name": "Shooter",
+   "tip": "Bei Shootern zählt Latenz mehr als Grafik: hohe, stabile FPS, Reflex/Anti-Lag, Mausbeschleunigung aus.",
+   "tips": [
+    "{lat}",
+    "Vollbild statt Randlos/Fenster",
+    "Schatten, Effekte und Nachbearbeitung auf niedrig – sie kosten viele FPS",
+    "Sichtfeld & Empfindlichkeit einmal festlegen und nicht mehr ändern"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Render-Auflösung",
+     [
+      "100 %",
+      "100 %",
+      "100 %"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Aus",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus / FXAA",
+      "TAA niedrig",
+      "TAA"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "Aus (nativ)"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Latenz",
+     [
+      "{lat} an",
+      "{lat} an + Boost",
+      "{lat} an + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset auf Niedrig",
+     30
+    ],
+    [
+     "Schatten aus",
+     10
+    ],
+    [
+     "{up} auf Leistung",
+     20
+    ],
+    [
+     "Overlays aus (Discord, Xbox Game Bar)",
+     3
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "rhythm": {
+   "name": "Rhythmus",
+   "tip": "Bei Rhythmusspielen zählt jede Millisekunde: Raw Input, Vollbild, hohe FPS und ein kabelgebundenes Eingabegerät.",
+   "tips": [
+    "<b>Raw Input</b> aktivieren, falls vorhanden",
+    "Vollbild statt Fenstermodus",
+    "Audio-Offset im Spiel kalibrieren",
+    "Kabelgebundene Kopfhörer – Bluetooth hat 100–200 ms Verzögerung"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Render-Auflösung",
+     [
+      "100 %",
+      "100 %",
+      "100 %"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Aus",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus / FXAA",
+      "TAA niedrig",
+      "TAA"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "Aus (nativ)"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Latenz",
+     [
+      "{lat} an",
+      "{lat} an + Boost",
+      "{lat} an + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset auf Niedrig",
+     30
+    ],
+    [
+     "Schatten aus",
+     10
+    ],
+    [
+     "{up} auf Leistung",
+     20
+    ],
+    [
+     "Overlays aus (Discord, Xbox Game Bar)",
+     3
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "sandbox": {
+   "name": "Sandbox",
+   "tip": "Sandbox-Spiele sind oft CPU- und RAM-lastig: Sichtweite ist der wichtigste Regler.",
+   "tips": [
+    "<b>Sichtweite</b> zuerst senken – größter FPS-Gewinn",
+    "Schatten und Partikel reduzieren",
+    "Max. Bildrate auf deine {hz} Hz begrenzen"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Mittel",
+      "Hoch",
+      "Hoch"
+     ]
+    ],
+    [
+     "Sichtweite",
+     [
+      "Mittel",
+      "Hoch",
+      "Sehr hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Aus",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "FPS-Limit",
+     [
+      "{hz} FPS",
+      "{hz} FPS",
+      "{hz} FPS"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Sichtweite eine Stufe runter",
+     20
+    ],
+    [
+     "Schatten aus",
+     15
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     5
+    ]
+   ]
+  },
+  "racing": {
+   "name": "Rennspiel",
+   "tip": "Rennspiele profitieren von konstanten Frametimes: FPS knapp unter der Hz-Zahl begrenzen und VRR (G-Sync/FreeSync) nutzen.",
+   "tips": [
+    "FPS knapp unter {hz} begrenzen + G-Sync/FreeSync",
+    "{up} auf <b>Qualität</b> für mehr FPS",
+    "Spiegel- und Reflexionsqualität senken"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Mittel",
+      "Hoch",
+      "Ultra"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "{up} Qualität"
+     ]
+    ],
+    [
+     "Raytracing",
+     [
+      "Aus",
+      "Aus",
+      "An (niedrig)"
+     ]
+    ],
+    [
+     "Volumetrische Effekte",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset eine Stufe runter",
+     25
+    ],
+    [
+     "{up} auf Leistung",
+     30
+    ],
+    [
+     "Raytracing aus",
+     25
+    ],
+    [
+     "Schatten & volumetrische Effekte auf Mittel",
+     12
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "open": {
+   "name": "Open World",
+   "tip": "Open-World-Spiele streamen ständig Daten: SSD, genug VRAM und eine vernünftige Weitsicht sind entscheidend.",
+   "tips": [
+    "Spiel auf einer <b>SSD</b> installieren",
+    "{up} auf <b>Qualität</b> oder <b>Ausgewogen</b>",
+    "Texturen an deinen VRAM anpassen",
+    "Vegetation/Gras eine Stufe niedriger"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Mittel",
+      "Hoch",
+      "Ultra"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "{up} Qualität"
+     ]
+    ],
+    [
+     "Raytracing",
+     [
+      "Aus",
+      "Aus",
+      "An (niedrig)"
+     ]
+    ],
+    [
+     "Volumetrische Effekte",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset eine Stufe runter",
+     25
+    ],
+    [
+     "{up} auf Leistung",
+     30
+    ],
+    [
+     "Raytracing aus",
+     25
+    ],
+    [
+     "Schatten & volumetrische Effekte auf Mittel",
+     12
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "sport": {
+   "name": "Sport",
+   "tip": "Bei Sportspielen sind gleichmäßige Frametimes und eine stabile Online-Verbindung wichtiger als maximale FPS.",
+   "tips": [
+    "Bildrate auf deine {hz} Hz begrenzen",
+    "Online: LAN-Kabel statt WLAN",
+    "Dynamische Auflösung aus"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Mittel",
+      "Hoch",
+      "Ultra"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "{up} Qualität"
+     ]
+    ],
+    [
+     "Raytracing",
+     [
+      "Aus",
+      "Aus",
+      "An (niedrig)"
+     ]
+    ],
+    [
+     "Volumetrische Effekte",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset eine Stufe runter",
+     25
+    ],
+    [
+     "{up} auf Leistung",
+     30
+    ],
+    [
+     "Raytracing aus",
+     25
+    ],
+    [
+     "Schatten & volumetrische Effekte auf Mittel",
+     12
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "moba": {
+   "name": "MOBA & Strategie",
+   "tip": "MOBAs und Strategiespiele sind meist CPU-lastig: hohe, stabile FPS und eine ruhige Verbindung zählen mehr als Grafik.",
+   "tips": [
+    "FPS begrenzen statt unbegrenzt – stabilere Frametimes",
+    "Schatten und Effekte niedrig",
+    "Vollbild statt Fenster"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Render-Auflösung",
+     [
+      "100 %",
+      "100 %",
+      "100 %"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Aus",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus / FXAA",
+      "TAA niedrig",
+      "TAA"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "Aus (nativ)"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Latenz",
+     [
+      "{lat} an",
+      "{lat} an + Boost",
+      "{lat} an + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset auf Niedrig",
+     30
+    ],
+    [
+     "Schatten aus",
+     10
+    ],
+    [
+     "{up} auf Leistung",
+     20
+    ],
+    [
+     "Overlays aus (Discord, Xbox Game Bar)",
+     3
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  "other": {
+   "name": "Sonstige",
+   "tip": "Allgemeine Tipps, die in fast jedem Spiel helfen.",
+   "tips": [
+    "{lat}",
+    "Vollbild statt Fenster",
+    "{up} nutzen, falls das Spiel es anbietet",
+    "Bildrate auf deine {hz} Hz begrenzen, wenn die GPU sonst ständig am Limit ist"
+   ],
+   "gfx": [
+    [
+     "Grafik-Preset",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Mittel",
+      "Hoch",
+      "Ultra"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "{up} Leistung",
+      "{up} Qualität",
+      "{up} Qualität"
+     ]
+    ],
+    [
+     "Raytracing",
+     [
+      "Aus",
+      "Aus",
+      "An (niedrig)"
+     ]
+    ],
+    [
+     "Volumetrische Effekte",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Bewegungsunschärfe",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)",
+      "Aus (G-Sync/FreeSync an)"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafik-Preset eine Stufe runter",
+     25
+    ],
+    [
+     "{up} auf Leistung",
+     30
+    ],
+    [
+     "Raytracing aus",
+     25
+    ],
+    [
+     "Schatten & volumetrische Effekte auf Mittel",
+     12
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  }
+ },
+ "games": [
+  {
+   "id": "valorant",
+   "name": "VALORANT",
+   "genre": "shooter",
+   "badge": "VAL",
+   "sub": "Taktik-Shooter · Vanguard",
+   "exes": [
+    "valorant-win64-shipping.exe"
+   ],
+   "riot": "valorant",
+   "tips": [
+    "{lat}",
+    "<b>Raw Input Buffer</b> aktivieren",
+    "<b>Multithreaded Rendering</b> an",
+    "Materialien/Details niedrig – maximale FPS"
+   ],
+   "gfx": [
+    [
+     "Materialqualität",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Texturqualität",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Detailqualität",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Keins",
+      "MSAA 2x",
+      "MSAA 4x"
+     ]
+    ],
+    [
+     "Anisotrope Filterung",
+     [
+      "2x",
+      "4x",
+      "8x"
+     ]
+    ],
+    [
+     "Vignette",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Multithreaded Rendering",
+     [
+      "An",
+      "An",
+      "An"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ],
+    [
+     "FPS-Limit",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Materialien & Details auf Niedrig",
+     25
+    ],
+    [
+     "Anti-Aliasing aus",
+     8
+    ],
+    [
+     "Multithreaded Rendering an",
+     15
+    ],
+    [
+     "Overlays aus (Discord, Xbox Game Bar)",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "cs2",
+   "name": "Counter-Strike 2",
+   "genre": "shooter",
+   "badge": "CS2",
+   "sub": "Taktik-Shooter · Source 2",
+   "exes": [
+    "cs2.exe"
+   ],
+   "steam": [
+    730
+   ],
+   "tips": [
+    "{lat}",
+    "Keine alten Startoptionen wie <b>-high</b> oder <b>-threads</b>",
+    "Boost Player Contrast an, Rest nach FPS-Bedarf",
+    "Vollbild statt Randlos"
+   ],
+   "gfx": [
+    [
+     "Schattenqualität",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Modell-/Texturdetails",
+     [
+      "Niedrig",
+      "Mittel",
+      "Mittel"
+     ]
+    ],
+    [
+     "Shader-Details",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Partikeldetails",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Multisampling",
+     [
+      "Keins",
+      "4x MSAA",
+      "4x MSAA"
+     ]
+    ],
+    [
+     "Umgebungsverdeckung",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "FidelityFX Super Res.",
+     [
+      "Aus (Qualität)",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Schatten & Shader auf Niedrig",
+     20
+    ],
+    [
+     "Multisampling aus",
+     12
+    ],
+    [
+     "Umgebungsverdeckung aus",
+     8
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "fortnite",
+   "name": "Fortnite",
+   "genre": "shooter",
+   "badge": "FN",
+   "sub": "Battle Royale · Unreal Engine 5",
+   "exes": [
+    "fortniteclient-win64-shipping.exe"
+   ],
+   "epic": [
+    "Fortnite"
+   ],
+   "tips": [
+    "Rendermodus <b>Performance</b> für maximale FPS",
+    "{lat}",
+    "Sichtweite mittel, Schatten aus",
+    "Shader-Kompilierung vor der ersten Runde abwarten"
+   ],
+   "gfx": [
+    [
+     "Rendermodus",
+     [
+      "Performance",
+      "Performance",
+      "DirectX 12"
+     ]
+    ],
+    [
+     "3D-Auflösung",
+     [
+      "100 %",
+      "100 %",
+      "100 %"
+     ]
+    ],
+    [
+     "Sichtweite",
+     [
+      "Mittel",
+      "Weit",
+      "Episch"
+     ]
+    ],
+    [
+     "Texturen",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten / Effekte",
+     [
+      "Aus",
+      "Aus",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Nanite / Lumen",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Upscaling",
+     [
+      "–",
+      "–",
+      "{up} Qualität"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Rendermodus „Performance“ statt DirectX 12",
+     45
+    ],
+    [
+     "Schatten & Effekte aus",
+     15
+    ],
+    [
+     "Nanite & Lumen aus",
+     25
+    ],
+    [
+     "Sichtweite auf Mittel",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "apex",
+   "name": "Apex Legends",
+   "genre": "shooter",
+   "badge": "APX",
+   "sub": "Battle Royale · Source",
+   "exes": [
+    "r5apex.exe",
+    "r5apex_dx12.exe"
+   ],
+   "steam": [
+    1172470
+   ],
+   "names": [
+    "apex legends"
+   ],
+   "tips": [
+    "{lat}",
+    "FPS-Limit per Startoption <b>+fps_max</b> setzen",
+    "Adaptive Auflösung aus",
+    "Texturbudget an deinen VRAM anpassen"
+   ],
+   "gfx": [
+    [
+     "Texturbudget",
+     [
+      "Niedrig (2 GB)",
+      "Mittel (3 GB)",
+      "Hoch (4 GB)"
+     ]
+    ],
+    [
+     "Umgebungsverdeckung",
+     [
+      "Deaktiviert",
+      "Deaktiviert",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Sonnenschatten",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Volumetrische Beleuchtung",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Modelldetails",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Hoch"
+     ]
+    ],
+    [
+     "Effektdetails",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Keins",
+      "TSAA",
+      "TSAA"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Umgebungsverdeckung aus",
+     12
+    ],
+    [
+     "Volumetrische Beleuchtung aus",
+     8
+    ],
+    [
+     "Sonnenschatten & Modelle auf Niedrig",
+     15
+    ],
+    [
+     "Overlays aus (Discord, Xbox Game Bar)",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "r6",
+   "name": "Rainbow Six Siege",
+   "genre": "shooter",
+   "badge": "R6",
+   "sub": "Taktik-Shooter · Ubisoft",
+   "exes": [
+    "rainbowsix.exe",
+    "rainbowsix_vulkan.exe",
+    "rainbowsix_be.exe",
+    "rainbowsixsiege.exe"
+   ],
+   "steam": [
+    359550
+   ],
+   "names": [
+    "rainbow six siege",
+    "tom clancy's rainbow six siege",
+    "rainbow six siege x"
+   ],
+   "tips": [
+    "{lat}",
+    "Vollbild statt Randlos",
+    "V-Sync aus, Renderskalierung 100 %",
+    "Texturqualität an VRAM anpassen"
+   ],
+   "gfx": [
+    [
+     "Textur",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Reflexionen",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Umgebungsverdeckung",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Linsen-Effekte",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus",
+      "TAA",
+      "TAA"
+     ]
+    ],
+    [
+     "Render-Skalierung",
+     [
+      "100",
+      "100",
+      "100"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Schatten & Reflexionen auf Niedrig",
+     18
+    ],
+    [
+     "Umgebungsverdeckung aus",
+     10
+    ],
+    [
+     "{up} auf Leistung",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "overwatch",
+   "name": "Overwatch 2",
+   "genre": "shooter",
+   "badge": "OW2",
+   "sub": "Hero-Shooter · Blizzard",
+   "exes": [
+    "overwatch.exe"
+   ],
+   "steam": [
+    2357570
+   ],
+   "bnet": "Pro",
+   "names": [
+    "overwatch",
+    "overwatch 2"
+   ],
+   "tips": [
+    "{lat}",
+    "<b>Reduce Buffering</b> an",
+    "Render-Skalierung 100 %, Rest nach FPS-Bedarf",
+    "Bildratenlimit: Display-basiert oder benutzerdefiniert"
+   ],
+   "gfx": [
+    [
+     "Grafikqualität",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Render-Skalierung",
+     [
+      "100 %",
+      "100 %",
+      "100 %"
+     ]
+    ],
+    [
+     "Schattendetails",
+     [
+      "Aus",
+      "Niedrig",
+      "Mittel"
+     ]
+    ],
+    [
+     "Lokale Nebeldetails",
+     [
+      "Niedrig",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "Dynamische Reflexionen",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Umgebungsverdeckung",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Bildschärfe/AA",
+     [
+      "Aus",
+      "Niedrig",
+      "Niedrig"
+     ]
+    ],
+    [
+     "NVIDIA Reflex",
+     [
+      "An",
+      "An + Boost",
+      "An + Boost"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Schatten aus",
+     15
+    ],
+    [
+     "Dynamische Reflexionen aus",
+     12
+    ],
+    [
+     "Umgebungsverdeckung aus",
+     8
+    ],
+    [
+     "Grafikqualität auf Niedrig",
+     20
+    ]
+   ]
+  },
+  {
+   "id": "cod",
+   "name": "Call of Duty",
+   "genre": "shooter",
+   "badge": "COD",
+   "sub": "Shooter · Activision",
+   "exes": [
+    "cod.exe",
+    "cod24-cod.exe",
+    "cod25-cod.exe",
+    "blackops6.exe"
+   ],
+   "steam": [
+    1938090
+   ],
+   "bnet": "Auks",
+   "names": [
+    "call of duty",
+    "call of duty®"
+   ],
+   "tips": [
+    "{lat}",
+    "<b>On-Demand Texture Streaming</b> aus bei langsamem Internet",
+    "{up} auf <b>Qualität</b>",
+    "Shader-Vorkompilierung vor dem ersten Match abwarten"
+   ]
+  },
+  {
+   "id": "pubg",
+   "name": "PUBG: Battlegrounds",
+   "genre": "shooter",
+   "badge": "PBG",
+   "sub": "Battle Royale · Unreal",
+   "exes": [
+    "tslgame.exe"
+   ],
+   "steam": [
+    578080
+   ],
+   "names": [
+    "pubg: battlegrounds",
+    "playerunknown's battlegrounds"
+   ],
+   "tips": [
+    "{lat}",
+    "Sichtweite <b>Ultra</b> (kostet kaum FPS, hilft beim Spotten)",
+    "Schatten, Effekte, Laub sehr niedrig",
+    "Anti-Aliasing mittel"
+   ]
+  },
+  {
+   "id": "tarkov",
+   "name": "Escape from Tarkov",
+   "genre": "shooter",
+   "badge": "EFT",
+   "sub": "Extraction-Shooter",
+   "exes": [
+    "escapefromtarkov.exe"
+   ],
+   "names": [
+    "escape from tarkov"
+   ],
+   "tips": [
+    "{lat}",
+    "{up} Qualität statt Native, wenn CPU nicht limitiert",
+    "Objekt-LOD 2–2.5, Gras-Schatten aus",
+    "Spiel auf einer SSD installieren"
+   ],
+   "paths": [
+    "C:\\Battlestate Games\\BsgLauncher\\BsgLauncher.exe"
+   ]
+  },
+  {
+   "id": "thefinals",
+   "name": "THE FINALS",
+   "genre": "shooter",
+   "badge": "TF",
+   "sub": "Arena-Shooter · Embark",
+   "exes": [
+    "discovery.exe"
+   ],
+   "steam": [
+    2073850
+   ],
+   "names": [
+    "the finals"
+   ],
+   "tips": [
+    "{lat}",
+    "Globale Beleuchtung <b>Static</b>",
+    "{up} auf Qualität",
+    "Effekte niedrig für bessere Sicht"
+   ]
+  },
+  {
+   "id": "deadlock",
+   "name": "Deadlock",
+   "genre": "moba",
+   "badge": "DL",
+   "sub": "Hero-Shooter · Valve",
+   "exes": [
+    "deadlock.exe",
+    "project8.exe"
+   ],
+   "steam": [
+    1422450
+   ],
+   "tips": [
+    "{lat}",
+    "{up} Qualität für stabile FPS",
+    "Schatten mittel, Effekte niedrig"
+   ]
+  },
+  {
+   "id": "lol",
+   "name": "League of Legends",
+   "genre": "moba",
+   "badge": "LoL",
+   "sub": "MOBA · Riot",
+   "exes": [
+    "league of legends.exe"
+   ],
+   "riot": "league_of_legends",
+   "tips": [
+    "Bildrate auf deine {hz} Hz begrenzen statt unbegrenzt",
+    "Schatten aus, Effekte mittel",
+    "Vollbild statt Randlos",
+    "Im Client: „Client bei Spielstart schließen“ an"
+   ],
+   "gfx": [
+    [
+     "Grafikqualität",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Schatten",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Charakterqualität",
+     [
+      "Mittel",
+      "Hoch",
+      "Sehr hoch"
+     ]
+    ],
+    [
+     "Effektqualität",
+     [
+      "Niedrig",
+      "Mittel",
+      "Hoch"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus",
+      "Aus",
+      "An"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "FPS-Limit",
+     [
+      "{hz} FPS",
+      "{hz} FPS",
+      "{hz} FPS"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Schatten aus",
+     20
+    ],
+    [
+     "Effekte auf Niedrig",
+     15
+    ],
+    [
+     "Anti-Aliasing aus",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "dota2",
+   "name": "Dota 2",
+   "genre": "moba",
+   "badge": "D2",
+   "sub": "MOBA · Valve",
+   "exes": [
+    "dota2.exe"
+   ],
+   "steam": [
+    570
+   ],
+   "tips": [
+    "Vulkan oder DirectX 11 testen – je nach System schneller",
+    "Bildrate auf deine {hz} Hz begrenzen",
+    "Schatten niedrig, Rest nach Geschmack"
+   ]
+  },
+  {
+   "id": "rocketleague",
+   "name": "Rocket League",
+   "genre": "sport",
+   "badge": "RL",
+   "sub": "Auto-Fußball · Psyonix",
+   "exes": [
+    "rocketleague.exe"
+   ],
+   "epic": [
+    "Sugar"
+   ],
+   "steam": [
+    252950
+   ],
+   "tips": [
+    "Bildrate auf deine {hz} Hz (oder unbegrenzt) stellen",
+    "V-Sync aus",
+    "Weltdetails <b>Performance</b>, Partikel niedrig"
+   ],
+   "gfx": [
+    [
+     "Render-Qualität",
+     [
+      "Hohe Leistung",
+      "Hohe Leistung",
+      "Hohe Qualität"
+     ]
+    ],
+    [
+     "Render-Detail",
+     [
+      "Leistung",
+      "Leistung",
+      "Hohe Qualität"
+     ]
+    ],
+    [
+     "Weltdetails",
+     [
+      "Leistung",
+      "Leistung",
+      "Hohe Qualität"
+     ]
+    ],
+    [
+     "Partikeldetails",
+     [
+      "Leistung",
+      "Leistung",
+      "Leistung"
+     ]
+    ],
+    [
+     "Effekte (Bloom, Unschärfe)",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "Anti-Aliasing",
+     [
+      "Aus",
+      "Aus",
+      "FXAA"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ],
+    [
+     "FPS-Limit",
+     [
+      "Unbegrenzt",
+      "Unbegrenzt",
+      "Unbegrenzt"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Render-Qualität „Hohe Leistung“",
+     35
+    ],
+    [
+     "Weltdetails auf Leistung",
+     15
+    ],
+    [
+     "Effekte aus",
+     8
+    ]
+   ]
+  },
+  {
+   "id": "osu",
+   "name": "osu!",
+   "genre": "rhythm",
+   "badge": "osu!",
+   "sub": "Rhythmus · Stable & Lazer",
+   "exes": [
+    "osu!.exe"
+   ],
+   "names": [
+    "osu!",
+    "osu!lazer"
+   ],
+   "tips": [
+    "<b>Raw Input</b> in den Optionen aktivieren",
+    "Bildlimit: <b>Unbegrenzt</b> oder „Optimal“",
+    "Vollbild statt Fenstermodus",
+    "Tablet: Windows Ink aus (z. B. OpenTabletDriver)"
+   ],
+   "paths": [
+    "%LOCALAPPDATA%\\osulazer\\current\\osu!.exe",
+    "%LOCALAPPDATA%\\osu!\\osu!.exe"
+   ]
+  },
+  {
+   "id": "minecraft",
+   "name": "Minecraft",
+   "genre": "sandbox",
+   "badge": "MC",
+   "sub": "Sandbox · Java & Bedrock",
+   "exes": [
+    "minecraft.windows.exe"
+   ],
+   "tips": [
+    "Java: Mod <b>Sodium</b> (Fabric) installieren – oft ein Vielfaches an FPS",
+    "Launcher: <b>4–6 GB RAM</b> zuweisen (zu viel verursacht Ruckler)",
+    "Sichtweite <b>8–12 Chunks</b>, Wolken & Partikel reduzieren",
+    "Max. Bildrate „Unbegrenzt“ + VSync aus – oder auf {hz} FPS begrenzen"
+   ],
+   "paths": [
+    "C:\\XboxGames\\Minecraft Launcher\\Content\\Minecraft.exe",
+    "%ProgramFiles(x86)%\\Minecraft Launcher\\MinecraftLauncher.exe",
+    "%APPDATA%\\.minecraft"
+   ],
+   "gfx": [
+    [
+     "Sichtweite",
+     [
+      "8 Chunks",
+      "12 Chunks",
+      "16 Chunks"
+     ]
+    ],
+    [
+     "Simulationsdistanz",
+     [
+      "5 Chunks",
+      "8 Chunks",
+      "10 Chunks"
+     ]
+    ],
+    [
+     "Grafik",
+     [
+      "Schnell",
+      "Schnell",
+      "Schön"
+     ]
+    ],
+    [
+     "Wolken",
+     [
+      "Aus",
+      "Schnell",
+      "Schön"
+     ]
+    ],
+    [
+     "Partikel",
+     [
+      "Minimal",
+      "Verringert",
+      "Alle"
+     ]
+    ],
+    [
+     "Mods",
+     [
+      "Sodium + Lithium",
+      "Sodium + Lithium",
+      "Sodium + Iris"
+     ]
+    ],
+    [
+     "V-Sync",
+     [
+      "Aus",
+      "Aus",
+      "Aus"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Sodium-Mod installieren (Fabric)",
+     120
+    ],
+    [
+     "Sichtweite auf 8–10 Chunks",
+     30
+    ],
+    [
+     "Grafik auf „Schnell“",
+     10
+    ],
+    [
+     "Wolken aus",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "roblox",
+   "name": "Roblox",
+   "genre": "sandbox",
+   "badge": "RBX",
+   "sub": "Sandbox · Plattform",
+   "exes": [
+    "robloxplayerbeta.exe"
+   ],
+   "tips": [
+    "Im Spielmenü <b>Maximale Bildrate</b> erhöhen – Standard ist 60 FPS, möglich sind 120, 144 und 240",
+    "Grafikqualität <b>manuell</b> statt automatisch",
+    "Vollbild (F11) statt Fenster",
+    "Externe FPS-Unlocker sind dank der eingebauten Option nicht mehr nötig"
+   ],
+   "paths": [
+    "%LOCALAPPDATA%\\Roblox\\Versions"
+   ],
+   "gfx": [
+    [
+     "Grafikmodus",
+     [
+      "Manuell",
+      "Manuell",
+      "Automatisch"
+     ]
+    ],
+    [
+     "Grafikqualität",
+     [
+      "3–4",
+      "5–6",
+      "8–10"
+     ]
+    ],
+    [
+     "FPS-Limit",
+     [
+      "{hz}",
+      "{hz}",
+      "{hz}"
+     ]
+    ],
+    [
+     "Vollbild",
+     [
+      "An",
+      "An",
+      "An"
+     ]
+    ]
+   ],
+   "boost": [
+    [
+     "Grafikqualität 2 Stufen runter",
+     25
+    ],
+    [
+     "Vollbild statt Fenster",
+     8
+    ],
+    [
+     "Browser & Hintergrund-Apps schließen",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "genre": "sandbox",
+   "badge": "RST",
+   "sub": "Survival · Facepunch",
+   "exes": [
+    "rustclient.exe"
+   ],
+   "steam": [
+    252490
+   ],
+   "tips": [
+    "{lat}",
+    "Grafikqualität 2–3, Schattenqualität niedrig",
+    "Gras-Sichtweite reduzieren",
+    "Spiel auf einer SSD installieren"
+   ]
+  },
+  {
+   "id": "fh5",
+   "name": "Forza Horizon 5",
+   "genre": "racing",
+   "badge": "FH5",
+   "sub": "Rennspiel · Playground",
+   "exes": [
+    "forzahorizon5.exe"
+   ],
+   "steam": [
+    1551360
+   ],
+   "tips": [
+    "Leistungsziel <b>Unbegrenzt</b> + VSync aus (mit G-Sync/FreeSync)",
+    "{up} auf <b>Qualität</b> für mehr FPS",
+    "Bei 8 GB VRAM: Texturen nicht auf „Extrem“",
+    "Beim ersten Start die Shader-Optimierung abwarten"
+   ]
+  },
+  {
+   "id": "fm",
+   "name": "Forza Motorsport",
+   "genre": "racing",
+   "badge": "FM",
+   "sub": "Rennspiel · Turn 10",
+   "exes": [
+    "forzamotorsport.exe"
+   ],
+   "steam": [
+    2440510
+   ],
+   "tips": [
+    "{up} auf Qualität",
+    "Raytracing aus für stabile FPS",
+    "Shader-Vorkompilierung abwarten"
+   ]
+  },
+  {
+   "id": "gta",
+   "name": "GTA V",
+   "genre": "open",
+   "badge": "GTA",
+   "sub": "Open World · Legacy & Enhanced",
+   "exes": [
+    "gta5.exe",
+    "gta5_enhanced.exe",
+    "gta5 enhanced.exe"
+   ],
+   "steam": [
+    271590,
+    3240220
+   ],
+   "epic": [
+    "9d2d0eb64d5c44529cece33fe2a46482"
+   ],
+   "names": [
+    "grand theft auto v",
+    "grand theft auto v enhanced",
+    "grand theft auto v legacy"
+   ],
+   "tips": [
+    "<b>Enhanced-Edition</b> nutzen (DirectX 12, {up})",
+    "<b>Grasqualität</b> auf Hoch statt Ultra – einer der größten FPS-Fresser",
+    "MSAA aus, stattdessen {up} oder TAA",
+    "Bei CPU-Limit: Bevölkerungsdichte & -vielfalt senken"
+   ]
+  },
+  {
+   "id": "cyberpunk",
+   "name": "Cyberpunk 2077",
+   "genre": "open",
+   "badge": "CP",
+   "sub": "Open World · CD PROJEKT RED",
+   "exes": [
+    "cyberpunk2077.exe"
+   ],
+   "steam": [
+    1091500
+   ],
+   "epic": [
+    "Ginger"
+   ],
+   "tips": [
+    "{up} auf Qualität oder Ausgewogen",
+    "Bildschirmraum-Reflexionen auf Mittel",
+    "Crowd Density niedrig bei CPU-Limit",
+    "Raytracing nur mit starker GPU"
+   ]
+  },
+  {
+   "id": "fc",
+   "name": "EA SPORTS FC",
+   "genre": "sport",
+   "badge": "FC",
+   "sub": "Fußball · FC 25 / FC 26",
+   "exes": [
+    "fc24.exe",
+    "fc25.exe",
+    "fc26.exe"
+   ],
+   "steam": [
+    2195250,
+    2669320,
+    3405690
+   ],
+   "names": [
+    "ea sports fc 24",
+    "ea sports fc 25",
+    "ea sports fc 26",
+    "ea sports fc™ 25",
+    "ea sports fc™ 26"
+   ],
+   "tips": [
+    "<b>Bildratenbegrenzung</b> auf deine {hz} Hz stellen (FC 26 bietet 144, 165 und 240)",
+    "<b>Dynamische Auflösung</b> aus für ein gleichmäßig scharfes Bild",
+    "Zwischensequenzen auf <b>volle Bildrate</b>",
+    "Online: LAN-Kabel statt WLAN"
+   ]
+  }
+ ]
+}
